@@ -1,13 +1,8 @@
 <div align="center">
 
-# ⌚ Daylight Trio
+# Daylight Trio
 
-**Quadrante digitale in stile LCD con 3 indicatori circolari per Amazfit Balance 3 e Amazfit Balance 2**
-
-![Versione](https://img.shields.io/badge/Versione-1.3.1-00B4D8?style=flat-square)
-![Dispositivi](https://img.shields.io/badge/Amazfit-Balance%203%20%7C%20Balance%202-1B263B?style=flat-square)
-![Temi](https://img.shields.io/badge/Temi-4%20Stili%20LCD-2A9D8F?style=flat-square)
-![Lingue](https://img.shields.io/badge/Lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE%20%7C%20PT-E76F51?style=flat-square)
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.2<!-- version:end -->).
 
 </div>
 
@@ -16,30 +11,28 @@
 <!-- install:start -->
 <div align="center">
 
-## 📲 Installa subito sul tuo smartwatch
+## Installazione tramite QR Code
 
-**Amazfit Balance 3 · Amazfit Balance 2 · Versione 1.3.1**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.2**
 
 <img src="install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
-**[⬇️ Download diretto (`daylight_trio.zpk`)](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio.zpk)**
+**[Scarica `daylight_trio.zpk`](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio.zpk)**
 
 </div>
 
-> [!IMPORTANT]
-> **Come installare in 3 semplici passaggi dall'app Zepp:**
-> 1. Apri l'app **Zepp** sul telefono, vai su **Profilo → Impostazioni → Informazioni** e tocca **7 volte** il logo Zepp per attivare la *Modalità sviluppatore*.
-> 2. Torna su **Profilo → il tuo orologio → Modalità sviluppatore → Scansiona**.
-> 3. Inquadra il QR code qui sopra (aperto su un PC, tablet o un altro telefono) e conferma l'installazione.
+1. Apri l'app **Zepp** sul telefono, vai in **Profilo → Impostazioni → Informazioni** e tocca **7 volte** il logo Zepp per attivare la *Modalità sviluppatore*.
+2. Torna su **Profilo → il tuo orologio → Modalità sviluppatore → Scansiona**.
+3. Inquadra il QR qui sopra (aperto su un PC, tablet o un altro schermo) e conferma.
 
 <details>
-<summary>Hai un <strong>Amazfit Balance (1ª generazione)</strong>? Apri il QR code dedicato</summary>
+<summary>Hai un <strong>Amazfit Balance (1ª generazione)</strong>? Apri il QR dedicato</summary>
 
 <div align="center">
 
-<img src="install/qr_balance1.png" width="260" alt="QR code Daylight Trio per Amazfit Balance 1ª generazione">
+<img src="install/qr_balance1.png" width="250" alt="QR code Daylight Trio per Amazfit Balance 1ª generazione">
 
-**[⬇️ Scarica `daylight_trio_balance1.zpk`](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio_balance1.zpk)**
+[Scarica `daylight_trio_balance1.zpk`](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio_balance1.zpk)
 
 </div>
 
@@ -48,94 +41,89 @@
 
 ---
 
-## 🧭 Come funziona il quadrante principale
-
-Ogni elemento di **Daylight Trio** è disposto per offrire lettura immediata sia alla luce del sole sia al buio, con tutto l'essenziale visibile a colpo d'occhio:
+## Com'è fatto il quadrante
 
 <div align="center">
 
-<img src="images/schermata_principale.png" width="760" alt="Mappa illustrata del quadrante principale di Daylight Trio">
+<img src="images/schermata_principale.png" width="760" alt="Mappa del quadrante principale di Daylight Trio">
 
 </div>
 
-| # | Elemento | Come funziona |
-|---|---|---|
-| **1** | **Arco Sonno (in alto sulla ghiera)** | Si riempie di **verde** in proporzione al tuo punteggio del sonno (`0–100`) vicino all'icona della luna sulla ghiera. |
-| **2** | **Meteo e Temperatura** | Mostra l'icona meteo dinamica (29 condizioni) e la temperatura attuale in `°C` o `°F` a seconda delle impostazioni dell'orologio. |
-| **3** | **Data (`GG/MM/AAAA`)** | Data sempre leggibile in alto; in modalità *Modifica*, toccando questa zona scegli il fuso della seconda ora. |
-| **4** | **Giorno della settimana** | Il giorno corrente è evidenziato con una pillola ad alto contrasto nella lingua impostata sull'orologio. |
-| **5** | **Ora LCD + Secondi + AM/PM** | Grandi cifre LCD a 7 segmenti; l'indicatore `AM`/`PM` appare automaticamente quando l'orologio è impostato sul formato 12 ore. In *Modifica*, toccando l'ora cambi il tema colore. |
-| **6** | **4 caselle/righe in basso** | 2 caselle centrali e 2 righe inferiori completamente personalizzabili con uno qualsiasi dei 23 dati disponibili. |
-| **7** | **Arco Batteria (in basso sulla ghiera)** | Si riempie di **blu** vicino al simbolo del fulmine; quando la batteria scende sotto il **20%** diventa automaticamente **rosso**. |
-| **8** | **4 Icone di stato** | Appaiono **solo quando lo stato è attivo** (telefono scollegato, Non disturbare, sveglia attiva, blocco schermo). |
-| **9–11** | **3 Indicatori circolari a destra** | Tre quadranti dedicati ai tuoi dati preferiti, completi di icona, valore e **arco di avanzamento automatico** rispetto all'obiettivo (es. passi, calorie, ore in piedi, batteria, fase lunare). |
+1. **Arco Sonno (in alto, verde):** riempimento proporzionale al punteggio del sonno (`0–100`), accanto alla luna sulla ghiera.
+2. **Meteo e temperatura:** icona meteo dinamica (29 condizioni) con temperatura in `°C` o `°F` in base alle impostazioni dell'orologio.
+3. **Data (`GG/MM/AAAA`):** toccandola dalla schermata *Modifica* scegli il fuso della seconda ora.
+4. **Giorno della settimana:** il giorno corrente è evidenziato nella lingua dell'orologio.
+5. **Ora, secondi e `AM`/`PM`:** cifre LCD grandi; `AM`/`PM` compare solo se usi il formato 12 ore. Dalla schermata *Modifica*, toccando l'ora cambi il tema colore.
+6. **4 caselle in basso:** 2 caselle centrali e 2 righe inferiori configurabili con qualsiasi dato tra i 23 disponibili.
+7. **Arco Batteria (in basso, blu):** segue la carica residua accanto al fulmine e diventa **rosso** sotto il 20%.
+8. **4 icone di stato:** restano nascoste quando non servono e compaiono solo se quello stato è attivo.
+9. **3 indicatori circolari a destra:** personalizzabili tra i 23 dati; per quelli con un obiettivo o una percentuale (passi, calorie, battito, ore in piedi, batteria, sonno, stress, SpO2, PAI, fase lunare) si riempie anche l'arco attorno al cerchio.
 
 ---
 
-## 🎨 4 temi colore LCD inclusi
+## I 4 temi
 
-Puoi cambiare stile in qualsiasi momento direttamente dall'orologio scegliendo tra **LCD classico**, **DARK** (scuro ad alto contrasto), **GREEN** (stile retro) e **AMBER** (caldo):
+Puoi passare in qualsiasi momento tra **LCD**, **DARK**, **GREEN** e **AMBER** direttamente dall'orologio. Se vuoi massimizzare la durata della batteria su schermo AMOLED, **DARK** è il più sobrio nei consumi.
 
 <div align="center">
 
-<img src="anteprima.png" width="540" alt="Anteprima dei 4 temi LCD, DARK, GREEN e AMBER">
+<img src="anteprima.png" width="540" alt="Anteprima dei 4 temi: LCD, DARK, GREEN e AMBER">
 
 </div>
 
 ---
 
-## 🌙 Come si leggono le Fasi Lunari
+## Fasi lunari
 
-Se assegni **LUNA** a uno dei 3 cerchi (o a una casella), il quadrante calcola automaticamente la fase lunare del giorno e ti mostra **tre informazioni insieme**:
-
-<div align="center">
-
-<img src="images/fasi_lunari.png" width="760" alt="Guida visiva alle 8 fasi lunari di Daylight Trio">
-
-</div>
-
-1. **L'icona lunare** (nei 3 indicatori circolari): raffigura una delle **8 fasi** reali, da Luna Nuova (disco scuro) a Luna Piena (disco illuminato).
-2. **La percentuale di illuminazione (`0%` – `100%`):** indica quanta superficie lunare è illuminata oggi (e nei cerchi riempie anche l'arco circolare).
-3. **Il segno `+` o `-` accanto all'etichetta (`LUNA+ %` / `LUNA- %`):**
-   - **`+` (crescente):** la luna sta crescendo, da Luna Nuova verso Luna Piena.
-   - **`-` (calante):** la luna sta calando, da Luna Piena verso Luna Nuova.
-
----
-
-## 🔔 Icone di stato (telefono scollegato, DND, sveglia, blocco) e Avviso Batteria
-
-Le icone in alto a destra restano **nascoste durante l'uso normale** per non affollare il quadrante e si accendono **solo quando serve**:
+Scegliendo **LUNA** in un cerchio o in una casella vedi insieme tre indicazioni:
 
 <div align="center">
 
-<img src="images/batteria_e_stato.png" width="760" alt="Spiegazione delle 4 icone di stato e dell'avviso rosso batteria sotto il 20%">
+<img src="images/fasi_lunari.png" width="760" alt="Le 8 fasi lunari di Daylight Trio">
 
 </div>
 
-- **Bluetooth rosso (telefono scollegato):** appare subito se lo smartwatch perde la connessione Bluetooth con il telefono o se il Bluetooth del telefono è spento. Finché il telefono resta scollegato, i dati che dipendono dalla sincronizzazione (come il meteo) possono mostrare `-` finché la connessione non torna attiva.
-- **Luna viola (Non disturbare):** indica che la modalità *Non disturbare* è attiva e le notifiche sono silenziate.
-- **Sveglia gialla:** indica che sull'orologio è impostata almeno una sveglia attiva.
-- **Lucchetto bianco:** indica che il blocco schermo è attivo.
-- **Avviso Batteria scarica (< 20%):** non appena la carica scende sotto il **20%**, l'arco inferiore della ghiera, le cifre della batteria (se presenti in un cerchio o in una riga) e la relativa etichetta diventano automaticamente **rossi** per attirare subito l'attenzione.
+- **Icona** (nei cerchi): una delle 8 fasi da Luna Nuova a Luna Piena.
+- **Percentuale (`0%–100%`):** porzione di luna illuminata quel giorno (e arco riempito in proporzione).
+- **Segno `+` o `-` (`LUNA+ %` / `LUNA- %`):** `+` indica luna crescente (da Nuova a Piena), `-` indica luna calante (da Piena a Nuova).
 
 ---
 
-## 🌦️ Meteo dinamico e Seconda Ora (fuso orario)
+## Icone di stato e batteria scarica
+
+Le 4 icone in alto a destra si accendono solo quando lo stato corrispondente è attivo:
 
 <div align="center">
 
-<img src="images/meteo_icone.png" width="760" alt="Esempi di icone meteo dinamiche di Daylight Trio">
+<img src="images/batteria_e_stato.png" width="760" alt="Icone di stato e avviso rosso batteria sotto il 20%">
 
 </div>
 
-- **Meteo automatico:** l'icona in alto si aggiorna da sola tra **29 condizioni atmosferiche** (sole, nuvoloso, coperto, pioggia leggera/forte, temporale, neve, grandine, nebbia, vento/polvere e varianti notturne con la luna) sincronizzate dall'app Zepp. Se compare `?` o `-`, basta aprire l'app Zepp sul telefono per aggiornare il meteo.
-- **Seconda Ora (`FUSO 2` / `UTC`):** utile se viaggi o lavori con un altro fuso orario. Tocca l'area della **Data** in modalità *Modifica* per scegliere lo scarto tra `UTC-8` e `UTC+10` (incluso `UTC+5.5`), poi inserisci **FUSO 2** in uno dei 7 riquadri dati: vedrai l'orario del secondo fuso con etichetta `UTC±X` (e `AM`/`PM` se usi il formato 12 ore).
+- **Bluetooth rosso:** l'orologio ha perso la connessione con il telefono (o il Bluetooth del telefono è spento). Ora, passi, battito, barometro, sveglia, fase lunare e seconda ora continuano a funzionare da soli; il meteo invece si aggiorna appena il telefono torna connesso.
+- **Luna viola:** modalità *Non disturbare* attiva.
+- **Sveglia gialla:** almeno una sveglia impostata e attiva sull'orologio.
+- **Lucchetto bianco:** blocco schermo attivo.
+- **Batteria sotto il 20%:** l'arco sulla ghiera, le cifre e l'etichetta della batteria diventano automaticamente **rossi**.
 
 ---
 
-## 🛠️ Schermata di Modifica (personalizzazione dal polso)
+## Meteo e seconda ora
 
-Per personalizzare tutto direttamente sull'orologio senza usare il telefono: **tieni premuto sul quadrante** e tocca **Modifica**.
+<div align="center">
+
+<img src="images/meteo_icone.png" width="760" alt="Esempi di icone meteo di Daylight Trio">
+
+</div>
+
+L'icona meteo cambia in base alle 29 condizioni trasmesse dall'app Zepp (sole, nuvoloso, coperto, pioggia, temporale, neve, nebbia e varianti notturne). Se vedi `?` o `-`, apri l'app Zepp sul telefono per sincronizzare il meteo.
+
+Per la **seconda ora** (`FUSO 2`), imposta prima lo scarto UTC (`UTC-8` … `UTC+10`, compreso `UTC+5.5`) toccando l'area della data in *Modifica*, poi assegna `FUSO 2` a una delle 7 posizioni.
+
+---
+
+## Come si personalizza
+
+Tieni premuto sul quadrante e tocca **Modifica**.
 
 <div align="center">
 
@@ -143,24 +131,21 @@ Per personalizzare tutto direttamente sull'orologio senza usare il telefono: **t
 
 </div>
 
-- Il bordo **azzurro acceso** indica la zona attualmente selezionata (le altre hanno un bordo grigio più tenue).
-- In alto compare un'etichetta chiara con il **nome dell'opzione selezionata** (es. `BPM`, `PASSI`, `LCD`, `UTC-5`).
-- Scorri o ruota la corona per cambiare valore, tocca un'altra area per passare alla successiva, quindi conferma per salvare:
-  - **Area dell'ora:** cambia tema (`LCD`, `DARK`, `GREEN`, `AMBER`).
-  - **Area della data:** cambia il fuso della seconda ora (`UTC-8` … `UTC+10`).
-  - **3 cerchi + 4 caselle/righe:** scegli liberamente uno qualsiasi dei **23 dati** qui sotto.
+Il riquadro selezionato ha il **bordo azzurro** (gli altri hanno un bordo grigio) e in alto compare il nome della voce scelta. Ruota la corona o scorri per cambiare opzione, poi conferma:
 
-### Tutte le 23 informazioni configurabili
+- **Area ora:** tema (`LCD`, `DARK`, `GREEN`, `AMBER`).
+- **Area data:** fuso orario della seconda ora (`UTC-8` … `UTC+10`).
+- **3 cerchi e 4 caselle in basso:** qualsiasi dato tra i **23** qui sotto.
 
-- **Salute e attività:** Battito cardiaco (`BPM`), Passi, Calorie (`kcal`), Distanza (`km`/`mi`), Stress, Ossigeno nel sangue (`SpO2 %`), Punteggio Sonno, PAI, Ore in piedi, Piani saliti.
-- **Meteo e ambiente:** Temperatura attuale, Umidità (`%`), Indice UV, Vento, Alba, Tramonto, Altitudine (`m`/`ft`), Pressione atmosferica (`hPa`), Fase lunare (`LUNA+ / LUNA- %`).
-- **Orologio e utilità:** Batteria (`%`), Prossima sveglia, Conto alla rovescia (Timer), Seconda ora (`FUSO 2`).
+**Salute e attività:** battito (`BPM`), passi, calorie (`kcal`), distanza (`km`/`mi`), stress, `SpO2 %`, punteggio sonno, PAI, ore in piedi, piani saliti.
+**Meteo e ambiente:** temperatura, umidità (`%`), indice UV, vento, alba, tramonto, altitudine (`m`/`ft`), pressione (`hPa`), fase lunare.
+**Orologio e utilità:** batteria (`%`), prossima sveglia, timer, seconda ora (`FUSO 2`).
 
 ---
 
-## 🌑 Schermata Always-On Display (AOD)
+## Always-On Display
 
-Quando abbassi il polso e lo schermo entra in modalità **Sempre attivo (AOD)**, il quadrante passa automaticamente a una schermata essenziale su sfondo nero puro AMOLED per ridurre al minimo il consumo della batteria, mostrando **data**, **ora** e **percentuale di batteria** perfettamente centrati:
+Quando lo schermo va in risparmio energetico, il quadrante passa su fondo nero puro AMOLED con **data**, **ora** e **batteria** centrati. Tutti e tre gli elementi sono gestiti direttamente dal sistema con pochissimi pixel accesi, così da limitare al massimo il consumo e proteggere lo schermo.
 
 <div align="center">
 
@@ -170,36 +155,32 @@ Quando abbassi il polso e lo schermo entra in modalità **Sempre attivo (AOD)**,
 
 ---
 
-## 🌍 Lingue e unità automatiche
+## Lingue e unità
 
-Non serve nessuna configurazione: Daylight Trio legge automaticamente le impostazioni del tuo orologio.
-- **Lingue supportate:** Italiano, Inglese, Spagnolo, Francese, Tedesco, Portoghese *(le altre lingue usano l'inglese)*.
-- **Formato ora:** `24 h` oppure `12 h` con indicatore `AM`/`PM` automatico.
-- **Unità di misura:** sistema metrico (`km`, `m`, `°C`) oppure imperiale (`mi`, `ft`, `°F`).
-
----
-
-## ❓ Domande frequenti
-
-**Perché compare un trattino `-` al posto di un numero?**
-Significa che l'orologio non ha ancora una misurazione recente per quel dato (ad esempio battito, stress, SpO2 o sonno della notte precedente) oppure che il meteo non è ancora sincronizzato con l'app Zepp sul telefono.
-
-**Cosa succede se il telefono si scollega?**
-Compare subito l'icona **Bluetooth rossa** in alto a destra. Tutte le funzioni locali dell'orologio (ora, data, passi, battito, barometro, sveglia, fase lunare, seconda ora, batteria) continuano a funzionare normalmente; solo il meteo richiede la connessione col telefono per aggiornarsi.
-
-**L'attivazione della Modalità sviluppatore nell'app Zepp è sicura?**
-Sì: è la funzione ufficiale dell'app Zepp per installare quadranti tramite QR code. Dopo l'installazione il quadrante funziona esattamente come quelli preinstallati.
-
-**La seconda ora cambia da sola con l'ora legale?**
-No, utilizza uno scarto UTC fisso che puoi aggiornare in un attimo toccando la data nella schermata *Modifica*.
+Il quadrante segue in automatico le impostazioni dell'orologio:
+- **Lingue:** italiano, inglese, spagnolo, francese, tedesco, portoghese (le altre lingue usano l'inglese).
+- **Ora e misure:** formato `12/24 h` con `AM`/`PM` automatico, `km`/`mi`, `m`/`ft`, `°C`/`°F`.
 
 ---
 
-## 📋 Cronologia versioni
+## Domande frequenti
 
-### v1.3.1
-- 4 temi colore LCD (`LCD`, `DARK`, `GREEN`, `AMBER`) e 9 aree personalizzabili dal polso.
-- 23 dati configurabili tra salute, attività, meteo, barometro, fase lunare (`+`/`-`), sveglia, timer e seconda ora.
-- Icone di stato dinamiche (Bluetooth scollegato, Non disturbare, Sveglia, Blocco schermo) e avviso rosso batteria sotto il 20%.
-- Always-On Display centrato con data, ora e batteria.
-- Supporto automatico per 6 lingue, formato 12/24 h e unità metriche/imperiali.
+**Perché in una casella compare `-`?**
+Quel sensore non ha ancora una lettura recente (es. battito, SpO2, stress o sonno) oppure il meteo deve risincronizzarsi con l'app Zepp.
+
+**La seconda ora segue l'ora legale?**
+No, usa uno scarto UTC fisso che puoi cambiare in un secondo dalla schermata *Modifica*.
+
+**Attivare la Modalità sviluppatore nell'app Zepp comporta rischi?**
+No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dallo store. Dopo l'installazione il quadrante si comporta come uno di serie.
+
+---
+
+## Novità e storico versioni
+
+### Ultime novità (v1.3.2)
+- Data nell'Always-On Display gestita direttamente dal sistema (zero risvegli JS in AOD) e cifre leggermente più tenui per consumare ancora meno.
+- Ridisegni evitati quando i dati non cambiano, lettura del sonno meno frequente e attivazione dei soli sensori effettivamente in uso.
+- Immagini compresse in modo lossless.
+
+Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i pacchetti dalle **[Release](https://github.com/rbernadev/Daylight-Trio-release/releases)**.
