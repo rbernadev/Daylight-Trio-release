@@ -2,6 +2,12 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.4 – 29 dicembre 2026
+- **Righe inferiori più compatte:** nelle due righe in basso (es. `6.80 km` e `65 BATT %`) il numero e l'etichetta ora restano sempre vicini e leggibili insieme, indipendentemente dalla lunghezza del valore.
+- **Icone nei cerchi ridimensionate e riposizionate:** ridotte a `16×16` e spostate leggermente più in alto dentro ciascun cerchio, così non toccano più il bordo del cerchio sottostante.
+- **Icone di stato più grandi e ad alto contrasto:** ingrandite da `18×18` a `22×22` con bordo chiaro sottile e simboli più luminosi per restare nitide anche sul tema **DARK**.
+- **Anteprima coerente:** corretti ora/AM, secondo fuso e dati di esempio in `anteprima.png`.
+
 ## 1.3.3 – 29 dicembre 2026
 - **Data completa sempre leggibile (`GG/MM/AAAA`):** sostituita la data con il widget nativo dell'orologio, risolvendo il troncamento dell'anno (`29/12/2`) emerso sul dispositivo reale e riducendo ulteriormente gli aggiornamenti in memoria.
 - **Icona meteo ridisegnata e riposizionata:** spostata all'interno del quadrante (senza più sforare sul bordo della ghiera) e inserita su un dischetto scuro coordinato con le icone di stato, così sole e nuvole risaltano bene su tutti e 4 i temi (compreso AMBER).
