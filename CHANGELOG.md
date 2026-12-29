@@ -2,6 +2,9 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.5 – 29 dicembre 2026
+- **Allineamento verticale delle due righe inferiori:** la seconda riga in basso (batteria) è ora perfettamente incolonnata sullo stesso asse della prima riga (`6.80 km`) e del divisore centrale tra le due caselle sopra.
+
 ## 1.3.4 – 29 dicembre 2026
 - **Righe inferiori più compatte:** nelle due righe in basso (es. `6.80 km` e `65 BATT %`) il numero e l'etichetta ora restano sempre vicini e leggibili insieme, indipendentemente dalla lunghezza del valore.
 - **Icone nei cerchi ridimensionate e riposizionate:** ridotte a `16×16` e spostate leggermente più in alto dentro ciascun cerchio, così non toccano più il bordo del cerchio sottostante.

@@ -2,7 +2,7 @@
 
 # Daylight Trio
 
-Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.4<!-- version:end -->).
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.5<!-- version:end -->).
 
 </div>
 
@@ -13,7 +13,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 ## Installazione tramite QR Code
 
-**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.4**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.5**
 
 <img src="install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
@@ -178,9 +178,9 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 
 ## Novità e storico versioni
 
-### Ultime novità (v1.3.4)
-- Nelle due righe inferiori numero ed etichetta ora stanno sempre vicini (es. `6.80 km`, `65 BATT %`) senza spazi vuoti in mezzo.
-- Icone nei 3 cerchi ridimensionate e centrate meglio dentro il cerchio, senza più toccare il bordo del cerchio vicino.
+### Ultime novità (v1.3.5)
+- Le due righe inferiori (es. `6.80 km` e `65 BATT %`) sono ora compatte e perfettamente allineate sullo stesso asse verticale del divisore centrale.
+- Icone nei 3 cerchi ridimensionate (`16×16`) e centrate dentro ciascun cerchio, senza più toccare i bordi vicini.
 - Icone di stato in alto più grandi (`22×22`) e con bordo sottile ad alto contrasto, ben leggibili anche sul tema **DARK**.
 
 Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i pacchetti dalle **[Release](https://github.com/rbernadev/Daylight-Trio-release/releases)**.
