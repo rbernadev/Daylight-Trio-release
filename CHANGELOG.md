@@ -2,6 +2,12 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.3 – 29 dicembre 2026
+- **Data completa sempre leggibile (`GG/MM/AAAA`):** sostituita la data con il widget nativo dell'orologio, risolvendo il troncamento dell'anno (`29/12/2`) emerso sul dispositivo reale e riducendo ulteriormente gli aggiornamenti in memoria.
+- **Icona meteo ridisegnata e riposizionata:** spostata all'interno del quadrante (senza più sforare sul bordo della ghiera) e inserita su un dischetto scuro coordinato con le icone di stato, così sole e nuvole risaltano bene su tutti e 4 i temi (compreso AMBER).
+- **Spaziature perfezionate:** più aria tra i secondi e il cerchio centrale, giorni della settimana staccati dal cerchio superiore e pillola del giorno corrente più comoda.
+- **Icone dedicate per tutte le 23 opzioni nei cerchi:** ogni metrica ora ha la propria icona (distanza, barometro, stress, SpO2, sonno, meteo, sveglia, timer, fuso, ecc.) al posto del puntino generico.
+
 ## 1.3.2 – 29 dicembre 2026
 - **Always-On Display completamente gestito dal sistema:** ora anche la data (oltre a ora e batteria) viene aggiornata direttamente dall'orologio senza svegliare il codice del quadrante, con cifre leggermente più tenui per ridurre ulteriormente il consumo su schermo AMOLED.
 - **Minore consumo in uso quotidiano:** il quadrante ridisegna gli elementi solo quando un valore cambia davvero, interroga il database del sonno con meno frequenza (ogni 15 minuti anziché ogni minuto) e attiva solo i sensori effettivamente scelti nelle 7 posizioni.

@@ -2,7 +2,7 @@
 
 # Daylight Trio
 
-Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.2<!-- version:end -->).
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.3<!-- version:end -->).
 
 </div>
 
@@ -13,7 +13,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 ## Installazione tramite QR Code
 
-**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.2**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.3**
 
 <img src="install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
@@ -178,9 +178,9 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 
 ## Novità e storico versioni
 
-### Ultime novità (v1.3.2)
-- Data nell'Always-On Display gestita direttamente dal sistema (zero risvegli JS in AOD) e cifre leggermente più tenui per consumare ancora meno.
-- Ridisegni evitati quando i dati non cambiano, lettura del sonno meno frequente e attivazione dei soli sensori effettivamente in uso.
-- Immagini compresse in modo lossless.
+### Ultime novità (v1.3.3)
+- Data completa (`GG/MM/AAAA`) gestita nativamente dal sistema, senza più troncamenti dell'anno sull'orologio reale.
+- Icona meteo riposizionata dentro il quadrante su dischetto scuro ad alto contrasto (ben visibile anche su tema AMBER).
+- Più spazio tra i secondi, i giorni della settimana e i cerchi a destra, e icone dedicate per tutte e 23 le metriche nei cerchi.
 
 Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i pacchetti dalle **[Release](https://github.com/rbernadev/Daylight-Trio-release/releases)**.
