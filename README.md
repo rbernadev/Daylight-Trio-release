@@ -2,7 +2,7 @@
 
 # Daylight Trio
 
-Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.6<!-- version:end -->).
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.7<!-- version:end -->).
 
 </div>
 
@@ -13,7 +13,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 ## Installazione tramite QR Code
 
-**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.6**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.7**
 
 <img src="https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
@@ -178,11 +178,11 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 
 ## Novità e storico versioni
 
-### Ultime novità (v1.3.6)
+### Ultime novità (v1.3.7)
+- **Versione in modalità Modifica:** entrando in *Modifica* compare ora in piccolo il numero di versione installato (es. `v1.3.7`) tra la data e l'ora, invisibile sul quadrante normale e in AOD.
 - **Always-On Display isolato:** in modalità AOD girano solo i widget nativi di data, ora e batteria, senza sensori né timer JS.
 - **Tocco rapido sui 7 slot:** toccando i 3 cerchi o le 4 caselle si apre direttamente l'app di sistema corrispondente.
 - **36 scelte per la seconda ora:** 24 scarti UTC (`UTC-10` … `UTC+12`) più 12 città con ora legale automatica (`NYC`, `LON`, `ROM`, `TYO`, `SYD`, ecc.), preservando i fusi già salvati.
-- **Formato data automatico:** rispetta `GG/MM/AAAA`, `MM/GG/AAAA` e `AAAA/MM/GG` sia sul quadrante principale sia in AOD.
-- **Distanza oltre 100 senza tagli, riquadri Modifica riallineati e misure Stress/SpO2 fresche.**
+- **Formato data automatico, distanza oltre 100 a 1 decimale, riquadri Modifica riallineati e misure Stress/SpO2 fresche.**
 
 Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i pacchetti dalle **[Release](https://github.com/rbernadev/Daylight-Trio-release/releases)**.

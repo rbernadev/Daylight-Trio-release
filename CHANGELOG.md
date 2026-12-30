@@ -2,6 +2,9 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.7 – 30 dicembre 2026
+- **Versione visibile in modalità Modifica:** il numero di versione installato (es. `v1.3.7`) compare ora in piccolo nella schermata di modifica tra la data e l'ora, restando completamente nascosto sul quadrante normale e in AOD.
+
 ## 1.3.6 – 30 dicembre 2026
 - **Always-On Display isolato per scena:** in modalità AOD il quadrante usa `getScene() === SCENE_AOD` e crea solo i widget nativi di data, ora e batteria, senza istanziare sensori né timer JS.
 - **Tocco rapido sui 7 slot:** toccando uno dei 3 cerchi o una delle 4 caselle in vista normale si apre l'app di sistema corrispondente (`IMG_CLICK` nativo, escluso `tz2`).
