@@ -2,6 +2,17 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.6 – 30 dicembre 2026
+- **Always-On Display isolato per scena:** in modalità AOD il quadrante usa `getScene() === SCENE_AOD` e crea solo i widget nativi di data, ora e batteria, senza istanziare sensori né timer JS.
+- **Tocco rapido sui 7 slot:** toccando uno dei 3 cerchi o una delle 4 caselle in vista normale si apre l'app di sistema corrispondente (`IMG_CLICK` nativo, escluso `tz2`).
+- **10 nuovi fusi orari + 12 città con ora legale automatica:** aggiunti in coda su `edit_id 122` (senza alterare le selezioni salvate) `UTC-10`, `-9`, `-7`, `-6`, `-2`, `-1`, `+3.5`, `+6`, `+11`, `+12` e 12 città (`NYC`, `LAX`, `CHI`, `LON`, `ROM`, `ATH`, `DXB`, `DEL`, `SIN`, `TYO`, `SYD`, `AKL`) con calcolo DST automatico.
+- **Distanza oltre 100 km/mi senza tagli:** da 100 in su la distanza passa automaticamente a 1 decimale (`100.0`) per restare entro la larghezza delle righe e dei cerchi.
+- **Formato data automatico:** la data segue ora le impostazioni di sistema (`GG/MM/AAAA`, `MM/GG/AAAA` e `AAAA/MM/GG`) sia sul quadrante principale sia in AOD.
+- **Modalità Modifica migliorata:** riallineati i riquadri inferiori (`113` e `114`) su valore ed etichetta e sincronizzate le anteprime di modifica con le etichette del quadrante (`LUNA` → `MOON`).
+- **Misure Stress e SpO2 sempre fresche:** le letture più vecchie di 2 ore (o con codice risultato SpO2 non valido) mostrano `-` al posto di valori obsoleti.
+- **Pulizia ciclo di vita:** aggiunta la rimozione difensiva delle callback in `onDestroy()`.
+- **Pacchetto `.zab` mirato a `480×480` e strumenti di verifica:** profili ristretti ai soli rotondi `480×480` (`NXP`/`ZPS`, peso dimezzato a ~4,8 MB), aggiunti `tools/smoke_test.js`, `layout.json`, `render.py`, `requirements.txt` e controllo coerenza versione in `make_install.py`.
+
 ## 1.3.5 – 29 dicembre 2026
 - **Allineamento verticale delle due righe inferiori:** la seconda riga in basso (batteria) è ora perfettamente incolonnata sullo stesso asse della prima riga (`6.80 km`) e del divisore centrale tra le due caselle sopra.
 

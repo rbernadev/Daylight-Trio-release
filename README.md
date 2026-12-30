@@ -2,7 +2,7 @@
 
 # Daylight Trio
 
-Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.5<!-- version:end -->).
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.6<!-- version:end -->).
 
 </div>
 
@@ -13,9 +13,9 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 ## Installazione tramite QR Code
 
-**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.5**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.6**
 
-<img src="install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
+<img src="https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
 **[Scarica `daylight_trio.zpk`](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio.zpk)**
 
@@ -30,7 +30,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 <div align="center">
 
-<img src="install/qr_balance1.png" width="250" alt="QR code Daylight Trio per Amazfit Balance 1ª generazione">
+<img src="https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/qr_balance1.png" width="250" alt="QR code Daylight Trio per Amazfit Balance 1ª generazione">
 
 [Scarica `daylight_trio_balance1.zpk`](https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/daylight_trio_balance1.zpk)
 
@@ -51,7 +51,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 1. **Arco Sonno (in alto, verde):** riempimento proporzionale al punteggio del sonno (`0–100`), accanto alla luna sulla ghiera.
 2. **Meteo e temperatura:** icona meteo dinamica (29 condizioni) con temperatura in `°C` o `°F` in base alle impostazioni dell'orologio.
-3. **Data (`GG/MM/AAAA`):** toccandola dalla schermata *Modifica* scegli il fuso della seconda ora.
+3. **Data (`GG/MM/AAAA`, `MM/GG/AAAA` o `AAAA/MM/GG`):** segue automaticamente il formato di sistema; toccandola dalla schermata *Modifica* scegli fuso o città della seconda ora.
 4. **Giorno della settimana:** il giorno corrente è evidenziato nella lingua dell'orologio.
 5. **Ora, secondi e `AM`/`PM`:** cifre LCD grandi; `AM`/`PM` compare solo se usi il formato 12 ore. Dalla schermata *Modifica*, toccando l'ora cambi il tema colore.
 6. **4 caselle in basso:** 2 caselle centrali e 2 righe inferiori configurabili con qualsiasi dato tra i 23 disponibili.
@@ -117,7 +117,7 @@ Le 4 icone in alto a destra si accendono solo quando lo stato corrispondente è 
 
 L'icona meteo cambia in base alle 29 condizioni trasmesse dall'app Zepp (sole, nuvoloso, coperto, pioggia, temporale, neve, nebbia e varianti notturne). Se vedi `?` o `-`, apri l'app Zepp sul telefono per sincronizzare il meteo.
 
-Per la **seconda ora** (`FUSO 2`), imposta prima lo scarto UTC (`UTC-8` … `UTC+10`, compreso `UTC+5.5`) toccando l'area della data in *Modifica*, poi assegna `FUSO 2` a una delle 7 posizioni.
+Per la **seconda ora** (`FUSO 2`), imposta prima lo scarto UTC (`UTC-10` … `UTC+12`, compresi `UTC+3.5` e `UTC+5.5`) oppure una delle **12 città con ora legale automatica** (`NYC`, `LAX`, `CHI`, `LON`, `ROM`, `ATH`, `DXB`, `DEL`, `SIN`, `TYO`, `SYD`, `AKL`) toccando l'area della data in *Modifica*, poi assegna `FUSO 2` a una delle 7 posizioni.
 
 ---
 
@@ -134,7 +134,7 @@ Tieni premuto sul quadrante e tocca **Modifica**.
 Il riquadro selezionato ha il **bordo azzurro** (gli altri hanno un bordo grigio) e in alto compare il nome della voce scelta. Ruota la corona o scorri per cambiare opzione, poi conferma:
 
 - **Area ora:** tema (`LCD`, `DARK`, `GREEN`, `AMBER`).
-- **Area data:** fuso orario della seconda ora (`UTC-8` … `UTC+10`).
+- **Area data:** fuso orario o città della seconda ora (`UTC-10` … `UTC+12` + 12 città con DST automatico).
 - **3 cerchi e 4 caselle in basso:** qualsiasi dato tra i **23** qui sotto.
 
 **Salute e attività:** battito (`BPM`), passi, calorie (`kcal`), distanza (`km`/`mi`), stress, `SpO2 %`, punteggio sonno, PAI, ore in piedi, piani saliti.
@@ -169,7 +169,7 @@ Il quadrante segue in automatico le impostazioni dell'orologio:
 Quel sensore non ha ancora una lettura recente (es. battito, SpO2, stress o sonno) oppure il meteo deve risincronizzarsi con l'app Zepp.
 
 **La seconda ora segue l'ora legale?**
-No, usa uno scarto UTC fisso che puoi cambiare in un secondo dalla schermata *Modifica*.
+Sì scegliendo una delle **12 città** in fondo al menu fusi (`NYC DST`, `ROM DST`, `LON DST`, `SYD DST`, ecc.); gli scarti `UTC` fissi invece non cambiano automaticamente.
 
 **Attivare la Modalità sviluppatore nell'app Zepp comporta rischi?**
 No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dallo store. Dopo l'installazione il quadrante si comporta come uno di serie.
@@ -178,9 +178,11 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 
 ## Novità e storico versioni
 
-### Ultime novità (v1.3.5)
-- Le due righe inferiori (es. `6.80 km` e `65 BATT %`) sono ora compatte e perfettamente allineate sullo stesso asse verticale del divisore centrale.
-- Icone nei 3 cerchi ridimensionate (`16×16`) e centrate dentro ciascun cerchio, senza più toccare i bordi vicini.
-- Icone di stato in alto più grandi (`22×22`) e con bordo sottile ad alto contrasto, ben leggibili anche sul tema **DARK**.
+### Ultime novità (v1.3.6)
+- **Always-On Display isolato:** in modalità AOD girano solo i widget nativi di data, ora e batteria, senza sensori né timer JS.
+- **Tocco rapido sui 7 slot:** toccando i 3 cerchi o le 4 caselle si apre direttamente l'app di sistema corrispondente.
+- **36 scelte per la seconda ora:** 24 scarti UTC (`UTC-10` … `UTC+12`) più 12 città con ora legale automatica (`NYC`, `LON`, `ROM`, `TYO`, `SYD`, ecc.), preservando i fusi già salvati.
+- **Formato data automatico:** rispetta `GG/MM/AAAA`, `MM/GG/AAAA` e `AAAA/MM/GG` sia sul quadrante principale sia in AOD.
+- **Distanza oltre 100 senza tagli, riquadri Modifica riallineati e misure Stress/SpO2 fresche.**
 
 Leggi lo storico completo in **[CHANGELOG.md](CHANGELOG.md)** oppure scarica i pacchetti dalle **[Release](https://github.com/rbernadev/Daylight-Trio-release/releases)**.
