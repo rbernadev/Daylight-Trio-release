@@ -2,6 +2,9 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.8 – 30 dicembre 2026
+- **Tocco rapido funzionante su tutti i 7 slot e le 23 opzioni:** spostate le aree sensibili in cima allo stack grafico (sopra gli archi esterni della ghiera che bloccavano i tocchi), sostituita l'immagine generica `16×16` con PNG trasparenti della dimensione esatta di ciascun riquadro e adottato `BUTTON` + `@zos/router` (`launchApp` API 3.0, con fallback `IMG_CLICK`) così anche la seconda ora (`FUSO 2`), la luna e il barometro aprono l'app di sistema corrispondente.
+
 ## 1.3.7 – 30 dicembre 2026
 - **Versione visibile in modalità Modifica:** il numero di versione installato (es. `v1.3.7`) compare ora in piccolo nella schermata di modifica tra la data e l'ora, restando completamente nascosto sul quadrante normale e in AOD.
 
