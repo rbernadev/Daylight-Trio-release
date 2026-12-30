@@ -2,7 +2,7 @@
 
 # Daylight Trio
 
-Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.8<!-- version:end -->).
+Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **Amazfit Balance 2** (<!-- version:start -->v1.3.9<!-- version:end -->).
 
 </div>
 
@@ -13,7 +13,7 @@ Quadrante LCD digitale con 3 indicatori circolari per **Amazfit Balance 3** e **
 
 ## Installazione tramite QR Code
 
-**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.8**
+**Amazfit Balance 3 e Amazfit Balance 2 · v1.3.9**
 
 <img src="https://raw.githubusercontent.com/rbernadev/Daylight-Trio-release/main/install/qr.png" width="320" alt="QR code di installazione Daylight Trio">
 
@@ -178,9 +178,10 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 
 ## Novità e storico versioni
 
-### Ultime novità (v1.3.8)
-- **Tocco rapido corretto su tutti i 7 slot (tutte le 23 metriche):** spostate le zone toccabili sopra agli archi esterni della ghiera con immagini trasparenti a misura reale e lancio diretto delle app di sistema tramite `@zos/router` (inclusi Orologio mondiale per `FUSO 2`, Sole e Luna e Barometro).
-- **Versione in modalità Modifica:** entrando in *Modifica* compare in piccolo il numero di versione installato (es. `v1.3.8`) tra la data e l'ora, invisibile sul quadrante normale e in AOD.
+### Ultime novità (v1.3.9)
+- **Tocco prolungato per la Modifica anche sopra i cerchi (in prova):** le zone toccabili usano il widget nativo del sistema, così la pressione prolungata dovrebbe aprire la *Modifica* ovunque (tranne sul riquadro `FUSO 2`).
+- **Tocco rapido su tutti i 7 slot:** toccando i 3 cerchi o le 4 caselle si apre l'app di sistema corrispondente (`FUSO 2` apre l'Orologio mondiale).
+- **Versione in modalità Modifica:** entrando in *Modifica* compare in piccolo il numero di versione installato (es. `v1.3.9`) tra la data e l'ora, invisibile sul quadrante normale e in AOD.
 - **Always-On Display isolato:** in modalità AOD girano solo i widget nativi di data, ora e batteria, senza sensori né timer JS.
 - **36 scelte per la seconda ora:** 24 scarti UTC (`UTC-10` … `UTC+12`) più 12 città con ora legale automatica (`NYC`, `LON`, `ROM`, `TYO`, `SYD`, ecc.), preservando i fusi già salvati.
 - **Formato data automatico, distanza oltre 100 a 1 decimale, riquadri Modifica riallineati e misure Stress/SpO2 fresche.**

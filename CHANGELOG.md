@@ -2,6 +2,9 @@
 
 Tutte le modifiche rilevanti di Daylight Trio, in ordine dalla più recente.
 
+## 1.3.9 – 30 dicembre 2026 (prova)
+- **Tocco prolungato per la Modifica anche sopra i cerchi (in prova):** le aree toccabili usano ora il widget nativo dei quadranti (`IMG_CLICK`), gestito dal sistema, al posto del pulsante che bloccava la pressione prolungata. Solo la seconda ora (`FUSO 2`), che non ha un tipo di dato nativo, resta con il pulsante che apre l'Orologio mondiale.
+
 ## 1.3.8 – 30 dicembre 2026
 - **Tocco rapido funzionante su tutti i 7 slot e le 23 opzioni:** spostate le aree sensibili in cima allo stack grafico (sopra gli archi esterni della ghiera che bloccavano i tocchi), sostituita l'immagine generica `16×16` con PNG trasparenti della dimensione esatta di ciascun riquadro e adottato `BUTTON` + `@zos/router` (`launchApp` API 3.0, con fallback `IMG_CLICK`) così anche la seconda ora (`FUSO 2`), la luna e il barometro aprono l'app di sistema corrispondente.
 
