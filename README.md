@@ -179,8 +179,7 @@ No, è il meccanismo previsto da Zepp per installare quadranti via QR fuori dall
 ## Novità e storico versioni
 
 ### Ultime novità (v1.3.9)
-- **Tocco prolungato per la Modifica anche sopra i cerchi (in prova):** le zone toccabili usano il widget nativo del sistema, così la pressione prolungata dovrebbe aprire la *Modifica* ovunque (tranne sul riquadro `FUSO 2`).
-- **Tocco rapido su tutti i 7 slot:** toccando i 3 cerchi o le 4 caselle si apre l'app di sistema corrispondente (`FUSO 2` apre l'Orologio mondiale).
+- **Tocco rapido e pressione prolungata sui 7 slot:** toccando i 3 cerchi o le 4 caselle si apre l'app di sistema corrispondente (`FUSO 2` apre l'Orologio mondiale), mentre la pressione prolungata sopra i cerchi continua ad aprire la *Modifica*.
 - **Versione in modalità Modifica:** entrando in *Modifica* compare in piccolo il numero di versione installato (es. `v1.3.9`) tra la data e l'ora, invisibile sul quadrante normale e in AOD.
 - **Always-On Display isolato:** in modalità AOD girano solo i widget nativi di data, ora e batteria, senza sensori né timer JS.
 - **36 scelte per la seconda ora:** 24 scarti UTC (`UTC-10` … `UTC+12`) più 12 città con ora legale automatica (`NYC`, `LON`, `ROM`, `TYO`, `SYD`, ecc.), preservando i fusi già salvati.
